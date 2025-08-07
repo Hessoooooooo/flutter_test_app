@@ -1,0 +1,32 @@
+name: sololeveling
+description: A new Flutter project.
+
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  audioplayers: ^5.2.1
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  collection: ^1.18.0
+  intl: ^0.18.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/fonts/
+    - assets/audio/system_notification.mp3
+
+  fonts:
+    - family: Digital7Mono
+      fonts:
+        - asset: assets/fonts/digital-7-mono.ttf
